@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Frontend build
+frontend/dist/
+
+# Runtime data (API keys, conversations, billing)
+backend/data/*
+!backend/data/.gitkeep
+!backend/data/cloud_models.example.json
+
+# ChromaDB vectors
+backend/chaos_engine/memory_store/
+
+# Pixel art asset generators (参考素材, not core code)
+assets/gen_assets*.py
+assets/__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+
+# Git submodules (ref-star is a reference copy)
+ref-star/
+ref-star/
+logo.png
+package-lock.json

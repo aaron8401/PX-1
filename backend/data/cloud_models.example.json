@@ -1,0 +1,38 @@
+[
+  {
+    "id": "deepseek-chat",
+    "name": "DeepSeek Chat",
+    "provider": "deepseek",
+    "api_base": "https://api.deepseek.com/v1",
+    "api_key": "",
+    "model": "deepseek-chat",
+    "context_window": 128000,
+    "max_tokens": 8192,
+    "enabled": true,
+    "vision": false
+  },
+  {
+    "id": "minimax-m2.7",
+    "name": "MiniMax-M2.7",
+    "provider": "minimax",
+    "api_base": "https://api.minimax.chat/v1",
+    "api_key": "",
+    "model": "MiniMax-M2.7",
+    "context_window": 128000,
+    "max_tokens": 8192,
+    "enabled": false,
+    "vision": false
+  },
+  {
+    "id": "qwen3.7-max",
+    "name": "Qwen3.7-Max",
+    "provider": "qwen",
+    "api_base": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "api_key": "",
+    "model": "qwen3.7-max",
+    "context_window": 131072,
+    "max_tokens": 8192,
+    "enabled": false,
+    "vision": false
+  }
+]

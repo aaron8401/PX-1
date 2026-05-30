@@ -1,0 +1,13 @@
+{
+  "name": "px1-wechat-adapter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "PX-1 微信适配器 - 基于 iLink Bot API",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "cc-weixin": "^0.2.0"
+  }
+}
